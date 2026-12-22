@@ -28,6 +28,8 @@ tiers all use that map.
 
 ## Getting started
 
+> This account was called `vszlx4` until December 2026 and is now `mughr4m`. Old links still lead here; use the new name in new ones.
+
 You need [Node.js](https://nodejs.org) 24.22.1 or later, which includes the
 [October 2026 security fixes](https://nodejs.org/en/blog/vulnerability/october-2026-security-releases). `npm install`
 stops on older versions; check with `node -v` and update from [nodejs.org](https://nodejs.org/en/download) or with
